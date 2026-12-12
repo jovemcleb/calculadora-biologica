@@ -14,7 +14,7 @@ Calculadora de **idade biológica** para a estação Confiança da Feira de Saú
 
 ## Como usar
 
-1. Abra o `index.html` no navegador ou acesse o site publicado na Vercel.
+1. Acesse https://calculadora-biologica.netlify.app/ ou abra o `index.html` no navegador.
 2. Preencha idade, sexo, peso, altura e, se tiver sido medida, a % de gordura corporal.
 3. Responda às 6 perguntas de hábitos. O relatório se atualiza enquanto você preenche.
 4. Clique em **Imprimir relatório**. Só o relatório vai para o papel, com os logos da Feira.
@@ -103,4 +103,6 @@ A calculadora divide essa diferença proporcionalmente pelos hábitos que faltam
 
 ## Publicação
 
-O site é estático. Basta importar este repositório na [Vercel](https://vercel.com/new) sem mudar nenhuma configuração. Cada novo commit na branch `main` é publicado automaticamente.
+O site está publicado no Netlify: **https://calculadora-biologica.netlify.app/**
+
+É um site estático, só o `index.html`, sem etapa de build. Cada novo commit na branch `main` atualiza o site automaticamente.
